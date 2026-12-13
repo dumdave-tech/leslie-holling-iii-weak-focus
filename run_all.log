@@ -1,0 +1,116 @@
+== s1_genL2
+L 1 imag part zero: True terms 10 0s
+L 2 imag part zero: True terms 184 1s
+== s2_taylor
+distinct denominators: {1, x2*x3, x2*x3*(-K + x2)*(-K + x3), K*x2*x3*(-K + x2)*(-K + x3), K*x2*x3} 0s
+== s3_exactV
+trace zero: True 0s
+rotated coefficients 0s
+L1 raw terms 11106 0s
+L2 raw terms 404715 1s
+net w exponents: [-3, -1]  max ib: 4
+L1 final numerator terms 2444  (divided by w^3 be^4) 1s
+net w exponents: [-7, -5, -3, -1]  max ib: 8
+L2 final numerator terms 22030  (divided by w^7 be^8) 13s
+L1 numerator content 1 factors [('x2*x3*K^2 - x2*x3*K + x2*x3 - x2*K - x3*K - K^3 + 2*K^2', 1), ('<68 terms, degrees (4, 4, 6)>', 1), ('K', 2), ('K - 1', 4), ('x3 - K', 9), ('x2 - K', 9)]
+L2 numerator content 1 factors [('<863 terms, degrees (9, 9, 16)>', 1), ('x2*x3*K^2 - x2*x3*K + x2*x3 - x2*K - x3*K - K^3 + 2*K^2', 2), ('K', 4), ('K - 1', 7), ('x3 - K', 19), ('x2 - K', 19)]
+== s4_project_x2
+N degrees (x2,x3,K): 4 4 6
+D1 degrees (x2,x3,K): 1 1 3
+T degrees (x2,x3,K): 1 2 3
+D1 = (K**2*x3 - K*x3 - K + x3) x2 + (-K*(K**2 - 2*K + x3))
+T  = ((-K**2 + x3)*(K*x3 + K - x3)) x2 + (-K*x3*(-3*K**2 + 2*K*x3 + 2*K - x3))
+lcN  factors (deg x3, deg K, #terms): [(1, 1, 3), (3, 3, 10)]   1s
+a1  factors (deg x3, deg K, #terms): [(1, 2, 4)]   1s
+a2  factors (deg x3, deg K, #terms): [(1, 2, 2), (1, 1, 3)]   1s
+ResD1T  factors (deg x3, deg K, #terms): [(0, 1, 1), (1, 1, 2), (2, 3, 8)]   1s
+ResND1  factors (deg x3, deg K, #terms): [(0, 1, 2), (0, 1, 1), (1, 0, 2), (1, 1, 2), (4, 6, 24)]   1s
+ResNT  factors (deg x3, deg K, #terms): [(1, 0, 1), (0, 1, 1), (1, 1, 3), (1, 0, 2), (1, 1, 2), (6, 9, 43)]   1s
+DiscN  factors (deg x3, deg K, #terms): [(0, 1, 2), (0, 1, 1), (1, 0, 2), (1, 1, 2), (14, 14, 172)]   2s
+N_x2=1  factors (deg x3, deg K, #terms): [(0, 1, 2), (1, 0, 2), (1, 2, 5), (1, 1, 2)]   2s
+N_x2=x3  factors (deg x3, deg K, #terms): [(1, 0, 1), (1, 0, 2), (6, 6, 24)]   2s
+D1_x2=1  factors (deg x3, deg K, #terms): [(0, 1, 2), (1, 1, 2)]   2s
+D1_x2=x3  factors (deg x3, deg K, #terms): [(2, 3, 6)]   2s
+T_x2=1  factors (deg x3, deg K, #terms): [(1, 1, 2), (1, 2, 4)]   2s
+T_x2=x3  factors (deg x3, deg K, #terms): [(0, 1, 2), (1, 0, 1), (2, 2, 4)]   2s
+== s5_project_x3
+2D projection set: 19 polys
+discriminants done 0s
+resultants done: 86 univariate factors 0s
+x3 breakpoints (all reals): 211
+== s6 low (Theorem A)
+distinct 2D polys (excluding K - x3): 18
+x3 samples: 61
+cells checked 355, admissible (nonempty x2-interval) 242, failures 0, 5s
+== s6 high (Theorem B)
+distinct 2D polys (excluding K - x3): 18
+x3 samples: 99
+cells checked 809, admissible (nonempty x2-interval) 809, failures 0, 11s
+== s7_crit
+R12 degs (0, 28, 38) 0s
+R13 degs (0, 24, 44) 0s
+R1K degs (0, 32, 38) 0s
+gcd of the three (common curve components): (0, 8, 18)
+common factors: [('K - 1', 2), ('x3 - 1', 4), ('x3 - K', 4), ('K', 12)]
+lc_x2(N): x3^4*K^4 - x3^4*K^3 - 2*x3^4*K^2 + 2*x3^4 - x3^3*K^4 + 5*x3^3*K^3 - 6*x3^3*K - x3^3 - 2*x3^2*K^4 + 6*x3^2*K^2 + 3*x3^2*K - 2*x3*K^3 - 3*x3*K^2 + K^3
+stripped degs (0, 18, 18) (0, 14, 16) (0, 22, 19)
+U1 degs (0, 523, 0) 1s
+U2 degs (0, 706, 0) 2s
+gcd in x3: (0, 318, 0)
+x3 candidates factors: [((0, 2, 0), 2), ((0, 1, 0), 142), ((0, 1, 0), 172)]
+== s8_crit_golden
+candidate K factors: [('K^2 - 3*K + 1', 1), ('K - 1', 4), ('K^2 + K - 1', 4), ('K', 24)]
+== s9_resNM
+Res_x2(N,M) degs (0, 71, 108) terms 3507 0s
+factors [((0, 1, 1), 1, 3), ((0, 4, 6), 1, 24), ((0, 20, 22), 1, 351), ((0, 1, 0), 2, 1), ((0, 1, 2), 2, 5), ((0, 0, 1), 13, 2), ((0, 1, 1), 18, 2), ((0, 1, 0), 24, 2), ((0, 0, 1), 44, 1)] 0s
+== s10_project_C
+2D set 20 [(1, 1), (3, 3), (1, 2), (1, 2), (0, 1), (1, 1), (2, 3), (0, 1), (1, 0), (4, 6), (1, 0), (6, 9), (14, 14), (1, 2), (6, 6), (2, 3), (1, 2), (2, 2), (1, 1), (20, 22)]
+discriminants 3s
+resultants: 112 univariate factors, max degree 126, 4s
+x3 breakpoints > 1: 93 4s
+== s11_cells_C
+x3 samples 95, cells 557, admissible 557, roots of N checked 27, failures 0, 49s
+== s12_lagrange
+R0 (0, 71, 108)
+Rs [(0, 95, 146), (0, 99, 142), (0, 99, 148)] 6s
+common curve factors: [('x3', 1), ('x3*K - x3 + K', 1), ('2*x3*K^2 + x3*K - x3 - 3*K^2 + K', 1), ('K - 1', 13), ('x3 - K', 18), ('x3 - 1', 24), ('K', 44)]
+stripped (0, 24, 28) [(0, 48, 52), (0, 47, 54), (0, 47, 51)]
+res_K (0, 2396, 0) 436s
+res_K (0, 2435, 0) 941s
+res_K (0, 2327, 0) 1367s
+x3 candidates: [('x3 + 1', 2), ((0, 16, 0), 2), ('x3', 515), ('x3 - 1', 813)] 1367s
+== s13_lagrange_curve
+N on curve: -K**6*(K - 1)**2*(x2 - 1)*(60*K**6*x2 - 72*K**6 - 106*K**5*x2**2 + 120*K**5*x2 + 42*K**5 + 45*K**4*x2**3 - 79*K**4*x2**2 - 77*K**4*x2 + 3*K**4 + 38*K**3*x2**3 + 98*K**3*x2**2 - 6*K**3*x2 - 18*K**3 - 84*K**2*x2**3 - 4*K**2*x2**2 + 20*K**2 + 42*K*x2**3 - 8*K*x2**2 - 2*K*x2 - 8*K - 9*x2**3 + 3*x2**2 + x2 + 1)
+gcd(N,M) on curve: K**6*(K - 1)**2*(x2 - 1)
+3/2 x3= 1.05 common x2: [1.00000000000000] D1: [0.25*K*(3.0*K - 1.0)/((K + 1.0)*(2.0*K - 1.0)) - 0.375]
+3 x3= 1.2 common x2: [1.00000000000000] D1: [4.0*K*(3.0*K - 1.0)/((K + 1.0)*(2.0*K - 1.0)) - 12.0]
+10 x3= 1.38755980861244 common x2: [1.00000000000000] D1: [81.0*K*(3.0*K - 1.0)/((K + 1.0)*(2.0*K - 1.0)) - 810.0]
+100 x3= 1.4876362008060102 common x2: [1.00000000000000] D1: [9801.0*K*(3.0*K - 1.0)/((K + 1.0)*(2.0*K - 1.0)) - 9.801e+5]
+== s14_lagrange_deg16
+real roots of the degree-16 factor: []
+== s15_checks
+test system: L1 = 0  L2 = -2
+test system with -r^2: L1 = -2
+V5 numerator content 1
+  factor <M, 17676 chars> power 1
+  factor x2*x3*K^2 - x2*x3*K + x2*x3 - x2*K - x3*K - K^3 + 2*K^2 power 2
+  factor K power 4
+  factor K - 1 power 7
+  factor x3 - K power 19
+  factor x2 - K power 19
+  V3 factor x2*x3*K^2 - x2*x3*K + x2*x3 - x2*K - x3*K - K^3 + 2*K^2 power 1
+  V3 factor <N> power 1
+  V3 factor K power 2
+  V3 factor K - 1 power 4
+  V3 factor x3 - K power 9
+  V3 factor x2 - K power 9
+lc_x2(N) shifted: terms 32 negative coefficients [((1, 4), -3), ((1, 3), -11), ((1, 2), -5), ((0, 4), -2), ((0, 3), -5), ((0, 2), -2)]
+== s16_lc_check
+lc_x2(N) = (K*x3 + K - x3)*(K**3*x3**3 - 2*K**3*x3**2 + 3*K**2*x3**2 - 3*K**2*x3 + K**2 - 2*K*x3**3 + 5*K*x3**2 - 2*K*x3 - 2*x3**3 + x3**2)
+Disc_K factors: -9*x3**14*(x3 - 2)*(x3 - 1)**2*(x3 + 1)*(2*x3 - 1)*(x3**2 + x3 - 1)**2*(38*x3**5 - 131*x3**4 + 84*x3**3 - 42*x3**2 + 18*x3 - 3)
+lc_K: x3**2*(x3 - 2)*(x3 + 1)
+on K = x3: x3**6*(x3 - 1)**2
+breakpoints > 1: [2.0, 2.0, 2.7730812213887805]
+x3 = 1.5  roots K > x3: [2.8673824507758225]
+x3 = 2.3865406106943903  roots K > x3: []
+x3 = 3.7730812213887805  roots K > x3: []
